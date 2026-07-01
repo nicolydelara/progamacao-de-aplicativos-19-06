@@ -1,0 +1,69 @@
+:root{
+    --bg:#FBEFEF;
+    --surface: #000000dc;
+    --card: #000000;
+    --primary: #000000;
+    --text: #f48e8e;
+    --muted: #000000;
+    --border: #F9DFDF;
+    
+}
+
+
+*{  
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+body{ 
+    font-family: 'inter''Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+}
+
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+.header{
+    position: sticky;
+    top: 0;
+
+    background-color: rgba(15, 23, 42, 95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    z-index: 999;
+}
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 0;
+}
+.logo{
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+{
+    display: flex;
+    gap: 30px;
+}
+
+nav a{
+      color:var(--text);
+      text-decoration: none;
+      transition: 3s;
+}
+
+nav a:hover{
+    color: var(--primary)
+}
